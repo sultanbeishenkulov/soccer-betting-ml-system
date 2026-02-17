@@ -26,7 +26,7 @@ def fetch_live_matches(competition=None):
 
 
 if __name__ == "__main__":
-    df = fetch_live_matches("PL")
+    df = fetch_live_matches()
     if df is not None:
         df.to_csv("data/live_matches.csv", index = False)
         print("Live matches saved to (live_matches.csv)")
